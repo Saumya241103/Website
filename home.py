@@ -19,7 +19,8 @@ def home(request: Request):
         "MySQL",
         "Automations",
         "Computer Vision",
-        "Networking"
+        "Networking",
+        "Cybesecurity"
     ]
 
     experiences = [
@@ -50,6 +51,13 @@ def home(request: Request):
             "period": "2024",
             "description": "Developed a Whatsapp automated messaging system to for an status update .",
             "highlights": ["Python", "Selenium", "Automation"]
+        },
+        {
+            "role": "CyberSecurity \"Blue Team Fundamentals\"",
+            "company": "From CyberWarfare Labs (CWL)",
+            "period": "2026",
+            "description": "Completed a course on Blue Team Fundamentals in CyberSecurity.",
+            "highlights": ["CyberSecurity", "Incident Response", "Threat Analysis"]
         }
     ]
 
