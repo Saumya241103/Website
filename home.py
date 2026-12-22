@@ -45,19 +45,19 @@ def home(request: Request):
             "description": "Worked on a vehicle location and accident/fire detection system using Arduino-based hardware and practical system design.",
             "highlights": ["Arduino UNO", "IoT prototype", "Problem solving"]
         },
-        {
-            "role": "Python Project Developed \"Whatsapp Automated Messaging System\"",
-            "company": "Personal Project",
-            "period": "2024",
-            "description": "Developed a Whatsapp automated messaging system to for an status update .",
-            "highlights": ["Python", "Selenium", "Automation"]
-        },
-        {
-            "role": "CyberSecurity \"Blue Team Fundamentals\"",
+        {   "role": "CyberSecurity \"Blue Team Fundamentals\"",
             "company": "From CyberWarfare Labs (CWL)",
             "period": "2026",
             "description": "Completed a course on Blue Team Fundamentals in CyberSecurity.",
             "highlights": ["CyberSecurity", "Incident Response", "Threat Analysis"]
+  
+        },
+        {   "role": "Python Project Developed \"Whatsapp Automated Messaging System\"",
+            "company": "Personal Project",
+            "period": "2024",
+            "description": "Developed a Whatsapp automated messaging system to for an status update .",
+            "highlights": ["Python", "Selenium", "Automation"]
+         
         }
     ]
 
